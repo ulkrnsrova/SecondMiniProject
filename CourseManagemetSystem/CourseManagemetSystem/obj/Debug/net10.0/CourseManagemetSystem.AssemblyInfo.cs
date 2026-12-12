@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("CourseManagemetSystem")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+024978aa64e7b033188100040969db6295a5b9fb")]
 [assembly: System.Reflection.AssemblyProductAttribute("CourseManagemetSystem")]
 [assembly: System.Reflection.AssemblyTitleAttribute("CourseManagemetSystem")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
