@@ -1,0 +1,38 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ulker\\Desktop\\SecondMiniProject\\CourseManagemetSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{40F8A963-1E6D-4A89-BABF-CDBB780AACEE}|CourseManagemetSystem\\CourseManagemetSystem.csproj|c:\\users\\ulker\\desktop\\secondminiproject\\coursemanagemetsystem\\coursemanagemetsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40F8A963-1E6D-4A89-BABF-CDBB780AACEE}|CourseManagemetSystem\\CourseManagemetSystem.csproj|solutionrelative:coursemanagemetsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ulker\\Desktop\\SecondMiniProject\\CourseManagemetSystem\\CourseManagemetSystem\\Program.cs",
+              "RelativeDocumentMoniker": "CourseManagemetSystem\\Program.cs",
+              "ToolTip": "C:\\Users\\ulker\\Desktop\\SecondMiniProject\\CourseManagemetSystem\\CourseManagemetSystem\\Program.cs",
+              "RelativeToolTip": "CourseManagemetSystem\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-12T11:32:25.948Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
