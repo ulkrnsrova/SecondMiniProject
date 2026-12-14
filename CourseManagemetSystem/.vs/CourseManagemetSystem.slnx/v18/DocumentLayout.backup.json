@@ -3,12 +3,40 @@
   "WorkspaceRootPath": "C:\\Users\\ulker\\Desktop\\SecondMiniProject\\CourseManagemetSystem\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{6A4DBCFA-400B-48F5-A338-4038BBB8B6BC}|Repository\\Repository.csproj|c:\\users\\ulker\\desktop\\secondminiproject\\coursemanagemetsystem\\repository\\repositories\\studentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A4DBCFA-400B-48F5-A338-4038BBB8B6BC}|Repository\\Repository.csproj|solutionrelative:repository\\repositories\\studentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{6A4DBCFA-400B-48F5-A338-4038BBB8B6BC}|Repository\\Repository.csproj|c:\\users\\ulker\\desktop\\secondminiproject\\coursemanagemetsystem\\repository\\repositories\\grouprepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{6A4DBCFA-400B-48F5-A338-4038BBB8B6BC}|Repository\\Repository.csproj|solutionrelative:repository\\repositories\\grouprepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{6A4DBCFA-400B-48F5-A338-4038BBB8B6BC}|Repository\\Repository.csproj|c:\\users\\ulker\\desktop\\secondminiproject\\coursemanagemetsystem\\repository\\repositories\\educationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6A4DBCFA-400B-48F5-A338-4038BBB8B6BC}|Repository\\Repository.csproj|solutionrelative:repository\\repositories\\educationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{6A4DBCFA-400B-48F5-A338-4038BBB8B6BC}|Repository\\Repository.csproj|c:\\users\\ulker\\desktop\\secondminiproject\\coursemanagemetsystem\\repository\\repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A4DBCFA-400B-48F5-A338-4038BBB8B6BC}|Repository\\Repository.csproj|solutionrelative:repository\\repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A4DBCFA-400B-48F5-A338-4038BBB8B6BC}|Repository\\Repository.csproj|c:\\users\\ulker\\desktop\\secondminiproject\\coursemanagemetsystem\\repository\\repositories\\interfaces\\ieducationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A4DBCFA-400B-48F5-A338-4038BBB8B6BC}|Repository\\Repository.csproj|solutionrelative:repository\\repositories\\interfaces\\ieducationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ulker\\Desktop\\SecondMiniProject\\CourseManagemetSystem\\Repository\\Migrations\\20261214152614_ChangeStudentGroupRelation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Repository\\Migrations\\20261214152614_ChangeStudentGroupRelation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A4DBCFA-400B-48F5-A338-4038BBB8B6BC}|Repository\\Repository.csproj|c:\\users\\ulker\\desktop\\secondminiproject\\coursemanagemetsystem\\repository\\repositories\\interfaces\\istudentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A4DBCFA-400B-48F5-A338-4038BBB8B6BC}|Repository\\Repository.csproj|solutionrelative:repository\\repositories\\interfaces\\istudentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A4DBCFA-400B-48F5-A338-4038BBB8B6BC}|Repository\\Repository.csproj|c:\\users\\ulker\\desktop\\secondminiproject\\coursemanagemetsystem\\repository\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A4DBCFA-400B-48F5-A338-4038BBB8B6BC}|Repository\\Repository.csproj|solutionrelative:repository\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D713F33-8208-48FC-A872-E4EA1D64792F}|Domain\\Domain.csproj|c:\\users\\ulker\\desktop\\secondminiproject\\coursemanagemetsystem\\domain\\entities\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D713F33-8208-48FC-A872-E4EA1D64792F}|Domain\\Domain.csproj|solutionrelative:domain\\entities\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D713F33-8208-48FC-A872-E4EA1D64792F}|Domain\\Domain.csproj|c:\\users\\ulker\\desktop\\secondminiproject\\coursemanagemetsystem\\domain\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D713F33-8208-48FC-A872-E4EA1D64792F}|Domain\\Domain.csproj|solutionrelative:domain\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{7D713F33-8208-48FC-A872-E4EA1D64792F}|Domain\\Domain.csproj|c:\\users\\ulker\\desktop\\secondminiproject\\coursemanagemetsystem\\domain\\entities\\education.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -19,20 +47,20 @@
       "RelativeMoniker": "D:0:0:{7D713F33-8208-48FC-A872-E4EA1D64792F}|Domain\\Domain.csproj|solutionrelative:domain\\entities\\group.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7D713F33-8208-48FC-A872-E4EA1D64792F}|Domain\\Domain.csproj|c:\\users\\ulker\\desktop\\secondminiproject\\coursemanagemetsystem\\domain\\entities\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7D713F33-8208-48FC-A872-E4EA1D64792F}|Domain\\Domain.csproj|solutionrelative:domain\\entities\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{6A4DBCFA-400B-48F5-A338-4038BBB8B6BC}|Repository\\Repository.csproj|c:\\users\\ulker\\desktop\\secondminiproject\\coursemanagemetsystem\\repository\\migrations\\20261214145330_addstudentmodelgroup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A4DBCFA-400B-48F5-A338-4038BBB8B6BC}|Repository\\Repository.csproj|solutionrelative:repository\\migrations\\20261214145330_addstudentmodelgroup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{6A4DBCFA-400B-48F5-A338-4038BBB8B6BC}|Repository\\Repository.csproj|c:\\users\\ulker\\desktop\\secondminiproject\\coursemanagemetsystem\\repository\\migrations\\20261212124420_addstudentgroupstable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6A4DBCFA-400B-48F5-A338-4038BBB8B6BC}|Repository\\Repository.csproj|solutionrelative:repository\\migrations\\20261212124420_addstudentgroupstable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ulker\\Desktop\\SecondMiniProject\\CourseManagemetSystem\\Repository\\Migrations\\20261214151916_AddStudentGroupRelation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Repository\\Migrations\\20261214151916_AddStudentGroupRelation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{6A4DBCFA-400B-48F5-A338-4038BBB8B6BC}|Repository\\Repository.csproj|c:\\users\\ulker\\desktop\\secondminiproject\\coursemanagemetsystem\\repository\\migrations\\20261212123958_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6A4DBCFA-400B-48F5-A338-4038BBB8B6BC}|Repository\\Repository.csproj|solutionrelative:repository\\migrations\\20261212123958_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ulker\\Desktop\\SecondMiniProject\\CourseManagemetSystem\\Repository\\Migrations\\20261214151053_ChangePasswordType.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Repository\\Migrations\\20261214151053_ChangePasswordType.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{6A4DBCFA-400B-48F5-A338-4038BBB8B6BC}|Repository\\Repository.csproj|c:\\users\\ulker\\desktop\\secondminiproject\\coursemanagemetsystem\\repository\\repositories\\baserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6A4DBCFA-400B-48F5-A338-4038BBB8B6BC}|Repository\\Repository.csproj|solutionrelative:repository\\repositories\\baserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{6A4DBCFA-400B-48F5-A338-4038BBB8B6BC}|Repository\\Repository.csproj|c:\\users\\ulker\\desktop\\secondminiproject\\coursemanagemetsystem\\repository\\repositories\\interfaces\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A4DBCFA-400B-48F5-A338-4038BBB8B6BC}|Repository\\Repository.csproj|solutionrelative:repository\\repositories\\interfaces\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{6A4DBCFA-400B-48F5-A338-4038BBB8B6BC}|Repository\\Repository.csproj|c:\\users\\ulker\\desktop\\secondminiproject\\coursemanagemetsystem\\repository\\repositories\\interfaces\\ibaserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -43,8 +71,24 @@
       "RelativeMoniker": "D:0:0:{6A4DBCFA-400B-48F5-A338-4038BBB8B6BC}|Repository\\Repository.csproj|solutionrelative:repository\\repositories\\interfaces\\igrouprepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{6A4DBCFA-400B-48F5-A338-4038BBB8B6BC}|Repository\\Repository.csproj|c:\\users\\ulker\\desktop\\secondminiproject\\coursemanagemetsystem\\repository\\repositories\\interfaces\\ieducationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6A4DBCFA-400B-48F5-A338-4038BBB8B6BC}|Repository\\Repository.csproj|solutionrelative:repository\\repositories\\interfaces\\ieducationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{6A4DBCFA-400B-48F5-A338-4038BBB8B6BC}|Repository\\Repository.csproj|c:\\users\\ulker\\desktop\\secondminiproject\\coursemanagemetsystem\\repository\\repositories\\baserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A4DBCFA-400B-48F5-A338-4038BBB8B6BC}|Repository\\Repository.csproj|solutionrelative:repository\\repositories\\baserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A4DBCFA-400B-48F5-A338-4038BBB8B6BC}|Repository\\Repository.csproj|c:\\users\\ulker\\desktop\\secondminiproject\\coursemanagemetsystem\\repository\\repositories\\educationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A4DBCFA-400B-48F5-A338-4038BBB8B6BC}|Repository\\Repository.csproj|solutionrelative:repository\\repositories\\educationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ulker\\Desktop\\SecondMiniProject\\CourseManagemetSystem\\Repository\\Migrations\\20261214141157_CreateGroupAddEducationId.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Repository\\Migrations\\20261214141157_CreateGroupAddEducationId.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A4DBCFA-400B-48F5-A338-4038BBB8B6BC}|Repository\\Repository.csproj|c:\\users\\ulker\\desktop\\secondminiproject\\coursemanagemetsystem\\repository\\migrations\\20261212124420_addstudentgroupstable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A4DBCFA-400B-48F5-A338-4038BBB8B6BC}|Repository\\Repository.csproj|solutionrelative:repository\\migrations\\20261212124420_addstudentgroupstable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A4DBCFA-400B-48F5-A338-4038BBB8B6BC}|Repository\\Repository.csproj|c:\\users\\ulker\\desktop\\secondminiproject\\coursemanagemetsystem\\repository\\migrations\\20261212123958_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A4DBCFA-400B-48F5-A338-4038BBB8B6BC}|Repository\\Repository.csproj|solutionrelative:repository\\migrations\\20261212123958_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{6A4DBCFA-400B-48F5-A338-4038BBB8B6BC}|Repository\\Repository.csproj|c:\\users\\ulker\\desktop\\secondminiproject\\coursemanagemetsystem\\repository\\migrations\\20261214131911_creategroupmodeladdeducation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -58,31 +102,73 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 3,
           "Children": [
             {
               "$type": "Document",
               "DocumentIndex": 4,
-              "Title": "Student.cs",
-              "DocumentMoniker": "C:\\Users\\ulker\\Desktop\\SecondMiniProject\\CourseManagemetSystem\\Domain\\Entities\\Student.cs",
-              "RelativeDocumentMoniker": "Domain\\Entities\\Student.cs",
-              "ToolTip": "C:\\Users\\ulker\\Desktop\\SecondMiniProject\\CourseManagemetSystem\\Domain\\Entities\\Student.cs",
-              "RelativeToolTip": "Domain\\Entities\\Student.cs",
+              "Title": "20261214152614_ChangeStudentGroupRelation.cs",
+              "DocumentMoniker": "C:\\Users\\ulker\\Desktop\\SecondMiniProject\\CourseManagemetSystem\\Repository\\Migrations\\20261214152614_ChangeStudentGroupRelation.cs",
+              "RelativeDocumentMoniker": "Repository\\Migrations\\20261214152614_ChangeStudentGroupRelation.cs",
+              "ToolTip": "C:\\Users\\ulker\\Desktop\\SecondMiniProject\\CourseManagemetSystem\\Repository\\Migrations\\20261214152614_ChangeStudentGroupRelation.cs",
+              "RelativeToolTip": "Repository\\Migrations\\20261214152614_ChangeStudentGroupRelation.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-14T13:59:26.505Z",
+              "WhenOpened": "2026-12-14T15:26:14.587Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IEducationRepository.cs",
+              "DocumentMoniker": "C:\\Users\\ulker\\Desktop\\SecondMiniProject\\CourseManagemetSystem\\Repository\\Repositories\\Interfaces\\IEducationRepository.cs",
+              "RelativeDocumentMoniker": "Repository\\Repositories\\Interfaces\\IEducationRepository.cs",
+              "ToolTip": "C:\\Users\\ulker\\Desktop\\SecondMiniProject\\CourseManagemetSystem\\Repository\\Repositories\\Interfaces\\IEducationRepository.cs",
+              "RelativeToolTip": "Repository\\Repositories\\Interfaces\\IEducationRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T10:57:46.685Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UserRepository.cs",
+              "DocumentMoniker": "C:\\Users\\ulker\\Desktop\\SecondMiniProject\\CourseManagemetSystem\\Repository\\Repositories\\UserRepository.cs",
+              "RelativeDocumentMoniker": "Repository\\Repositories\\UserRepository.cs",
+              "ToolTip": "C:\\Users\\ulker\\Desktop\\SecondMiniProject\\CourseManagemetSystem\\Repository\\Repositories\\UserRepository.cs",
+              "RelativeToolTip": "Repository\\Repositories\\UserRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T15:03:50.935Z",
               "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "StudentRepository.cs",
+              "DocumentMoniker": "C:\\Users\\ulker\\Desktop\\SecondMiniProject\\CourseManagemetSystem\\Repository\\Repositories\\StudentRepository.cs",
+              "RelativeDocumentMoniker": "Repository\\Repositories\\StudentRepository.cs",
+              "ToolTip": "C:\\Users\\ulker\\Desktop\\SecondMiniProject\\CourseManagemetSystem\\Repository\\Repositories\\StudentRepository.cs",
+              "RelativeToolTip": "Repository\\Repositories\\StudentRepository.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwB8AAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T14:44:37.748Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
               "Title": "GroupRepository.cs",
               "DocumentMoniker": "C:\\Users\\ulker\\Desktop\\SecondMiniProject\\CourseManagemetSystem\\Repository\\Repositories\\GroupRepository.cs",
               "RelativeDocumentMoniker": "Repository\\Repositories\\GroupRepository.cs",
-              "ToolTip": "C:\\Users\\ulker\\Desktop\\SecondMiniProject\\CourseManagemetSystem\\Repository\\Repositories\\GroupRepository.cs*",
-              "RelativeToolTip": "Repository\\Repositories\\GroupRepository.cs*",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAABWAAAAAAAAAA==",
+              "ToolTip": "C:\\Users\\ulker\\Desktop\\SecondMiniProject\\CourseManagemetSystem\\Repository\\Repositories\\GroupRepository.cs",
+              "RelativeToolTip": "Repository\\Repositories\\GroupRepository.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAADwvygAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-14T12:44:29.495Z",
               "EditorCaption": "",
@@ -90,13 +176,195 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 5,
+              "Title": "IStudentRepository.cs",
+              "DocumentMoniker": "C:\\Users\\ulker\\Desktop\\SecondMiniProject\\CourseManagemetSystem\\Repository\\Repositories\\Interfaces\\IStudentRepository.cs",
+              "RelativeDocumentMoniker": "Repository\\Repositories\\Interfaces\\IStudentRepository.cs",
+              "ToolTip": "C:\\Users\\ulker\\Desktop\\SecondMiniProject\\CourseManagemetSystem\\Repository\\Repositories\\Interfaces\\IStudentRepository.cs",
+              "RelativeToolTip": "Repository\\Repositories\\Interfaces\\IStudentRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T14:24:55.53Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\ulker\\Desktop\\SecondMiniProject\\CourseManagemetSystem\\Repository\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Repository\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\ulker\\Desktop\\SecondMiniProject\\CourseManagemetSystem\\Repository\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "Repository\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAA5wCIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T15:13:35.047Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Student.cs",
+              "DocumentMoniker": "C:\\Users\\ulker\\Desktop\\SecondMiniProject\\CourseManagemetSystem\\Domain\\Entities\\Student.cs",
+              "RelativeDocumentMoniker": "Domain\\Entities\\Student.cs",
+              "ToolTip": "C:\\Users\\ulker\\Desktop\\SecondMiniProject\\CourseManagemetSystem\\Domain\\Entities\\Student.cs",
+              "RelativeToolTip": "Domain\\Entities\\Student.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T13:59:26.505Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\ulker\\Desktop\\SecondMiniProject\\CourseManagemetSystem\\Domain\\Entities\\User.cs",
+              "RelativeDocumentMoniker": "Domain\\Entities\\User.cs",
+              "ToolTip": "C:\\Users\\ulker\\Desktop\\SecondMiniProject\\CourseManagemetSystem\\Domain\\Entities\\User.cs",
+              "RelativeToolTip": "Domain\\Entities\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T15:09:23.151Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Education.cs",
+              "DocumentMoniker": "C:\\Users\\ulker\\Desktop\\SecondMiniProject\\CourseManagemetSystem\\Domain\\Entities\\Education.cs",
+              "RelativeDocumentMoniker": "Domain\\Entities\\Education.cs",
+              "ToolTip": "C:\\Users\\ulker\\Desktop\\SecondMiniProject\\CourseManagemetSystem\\Domain\\Entities\\Education.cs",
+              "RelativeToolTip": "Domain\\Entities\\Education.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T11:59:02.823Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Group.cs",
+              "DocumentMoniker": "C:\\Users\\ulker\\Desktop\\SecondMiniProject\\CourseManagemetSystem\\Domain\\Entities\\Group.cs",
+              "RelativeDocumentMoniker": "Domain\\Entities\\Group.cs",
+              "ToolTip": "C:\\Users\\ulker\\Desktop\\SecondMiniProject\\CourseManagemetSystem\\Domain\\Entities\\Group.cs",
+              "RelativeToolTip": "Domain\\Entities\\Group.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T12:49:45.848Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "20261214145330_AddStudentModelGRoup.cs",
+              "DocumentMoniker": "C:\\Users\\ulker\\Desktop\\SecondMiniProject\\CourseManagemetSystem\\Repository\\Migrations\\20261214145330_AddStudentModelGRoup.cs",
+              "RelativeDocumentMoniker": "Repository\\Migrations\\20261214145330_AddStudentModelGRoup.cs",
+              "ToolTip": "C:\\Users\\ulker\\Desktop\\SecondMiniProject\\CourseManagemetSystem\\Repository\\Migrations\\20261214145330_AddStudentModelGRoup.cs",
+              "RelativeToolTip": "Repository\\Migrations\\20261214145330_AddStudentModelGRoup.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwCEAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T14:53:30.844Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "20261214151916_AddStudentGroupRelation.cs",
+              "DocumentMoniker": "C:\\Users\\ulker\\Desktop\\SecondMiniProject\\CourseManagemetSystem\\Repository\\Migrations\\20261214151916_AddStudentGroupRelation.cs",
+              "RelativeDocumentMoniker": "Repository\\Migrations\\20261214151916_AddStudentGroupRelation.cs",
+              "ToolTip": "C:\\Users\\ulker\\Desktop\\SecondMiniProject\\CourseManagemetSystem\\Repository\\Migrations\\20261214151916_AddStudentGroupRelation.cs",
+              "RelativeToolTip": "Repository\\Migrations\\20261214151916_AddStudentGroupRelation.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T15:19:16.448Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "20261214151053_ChangePasswordType.cs",
+              "DocumentMoniker": "C:\\Users\\ulker\\Desktop\\SecondMiniProject\\CourseManagemetSystem\\Repository\\Migrations\\20261214151053_ChangePasswordType.cs",
+              "RelativeDocumentMoniker": "Repository\\Migrations\\20261214151053_ChangePasswordType.cs",
+              "ToolTip": "C:\\Users\\ulker\\Desktop\\SecondMiniProject\\CourseManagemetSystem\\Repository\\Migrations\\20261214151053_ChangePasswordType.cs",
+              "RelativeToolTip": "Repository\\Migrations\\20261214151053_ChangePasswordType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T15:10:53.618Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "IUserRepository.cs",
+              "DocumentMoniker": "C:\\Users\\ulker\\Desktop\\SecondMiniProject\\CourseManagemetSystem\\Repository\\Repositories\\Interfaces\\IUserRepository.cs",
+              "RelativeDocumentMoniker": "Repository\\Repositories\\Interfaces\\IUserRepository.cs",
+              "ToolTip": "C:\\Users\\ulker\\Desktop\\SecondMiniProject\\CourseManagemetSystem\\Repository\\Repositories\\Interfaces\\IUserRepository.cs",
+              "RelativeToolTip": "Repository\\Repositories\\Interfaces\\IUserRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T14:57:42.17Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "IBaseRepository.cs",
+              "DocumentMoniker": "C:\\Users\\ulker\\Desktop\\SecondMiniProject\\CourseManagemetSystem\\Repository\\Repositories\\Interfaces\\IBaseRepository.cs",
+              "RelativeDocumentMoniker": "Repository\\Repositories\\Interfaces\\IBaseRepository.cs",
+              "ToolTip": "C:\\Users\\ulker\\Desktop\\SecondMiniProject\\CourseManagemetSystem\\Repository\\Repositories\\Interfaces\\IBaseRepository.cs",
+              "RelativeToolTip": "Repository\\Repositories\\Interfaces\\IBaseRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-12T12:53:58.435Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "IGroupRepository.cs",
+              "DocumentMoniker": "C:\\Users\\ulker\\Desktop\\SecondMiniProject\\CourseManagemetSystem\\Repository\\Repositories\\Interfaces\\IGroupRepository.cs",
+              "RelativeDocumentMoniker": "Repository\\Repositories\\Interfaces\\IGroupRepository.cs",
+              "ToolTip": "C:\\Users\\ulker\\Desktop\\SecondMiniProject\\CourseManagemetSystem\\Repository\\Repositories\\Interfaces\\IGroupRepository.cs",
+              "RelativeToolTip": "Repository\\Repositories\\Interfaces\\IGroupRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T12:26:28.847Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "BaseRepository.cs",
+              "DocumentMoniker": "C:\\Users\\ulker\\Desktop\\SecondMiniProject\\CourseManagemetSystem\\Repository\\Repositories\\BaseRepository.cs",
+              "RelativeDocumentMoniker": "Repository\\Repositories\\BaseRepository.cs",
+              "ToolTip": "C:\\Users\\ulker\\Desktop\\SecondMiniProject\\CourseManagemetSystem\\Repository\\Repositories\\BaseRepository.cs",
+              "RelativeToolTip": "Repository\\Repositories\\BaseRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-12T13:09:58.476Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
               "Title": "EducationRepository.cs",
               "DocumentMoniker": "C:\\Users\\ulker\\Desktop\\SecondMiniProject\\CourseManagemetSystem\\Repository\\Repositories\\EducationRepository.cs",
               "RelativeDocumentMoniker": "Repository\\Repositories\\EducationRepository.cs",
               "ToolTip": "C:\\Users\\ulker\\Desktop\\SecondMiniProject\\CourseManagemetSystem\\Repository\\Repositories\\EducationRepository.cs",
               "RelativeToolTip": "Repository\\Repositories\\EducationRepository.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAABUAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAgAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-14T11:38:15.067Z",
               "EditorCaption": "",
@@ -104,7 +372,21 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 19,
+              "Title": "20261214141157_CreateGroupAddEducationId.cs",
+              "DocumentMoniker": "C:\\Users\\ulker\\Desktop\\SecondMiniProject\\CourseManagemetSystem\\Repository\\Migrations\\20261214141157_CreateGroupAddEducationId.cs",
+              "RelativeDocumentMoniker": "Repository\\Migrations\\20261214141157_CreateGroupAddEducationId.cs",
+              "ToolTip": "C:\\Users\\ulker\\Desktop\\SecondMiniProject\\CourseManagemetSystem\\Repository\\Migrations\\20261214141157_CreateGroupAddEducationId.cs",
+              "RelativeToolTip": "Repository\\Migrations\\20261214141157_CreateGroupAddEducationId.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T14:11:57.868Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
               "Title": "20261212124420_AddStudentGroupsTable.cs",
               "DocumentMoniker": "C:\\Users\\ulker\\Desktop\\SecondMiniProject\\CourseManagemetSystem\\Repository\\Migrations\\20261212124420_AddStudentGroupsTable.cs",
               "RelativeDocumentMoniker": "Repository\\Migrations\\20261212124420_AddStudentGroupsTable.cs",
@@ -117,35 +399,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "Group.cs",
-              "DocumentMoniker": "C:\\Users\\ulker\\Desktop\\SecondMiniProject\\CourseManagemetSystem\\Domain\\Entities\\Group.cs",
-              "RelativeDocumentMoniker": "Domain\\Entities\\Group.cs",
-              "ToolTip": "C:\\Users\\ulker\\Desktop\\SecondMiniProject\\CourseManagemetSystem\\Domain\\Entities\\Group.cs",
-              "RelativeToolTip": "Domain\\Entities\\Group.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAiAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-14T12:49:45.848Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "Education.cs",
-              "DocumentMoniker": "C:\\Users\\ulker\\Desktop\\SecondMiniProject\\CourseManagemetSystem\\Domain\\Entities\\Education.cs",
-              "RelativeDocumentMoniker": "Domain\\Entities\\Education.cs",
-              "ToolTip": "C:\\Users\\ulker\\Desktop\\SecondMiniProject\\CourseManagemetSystem\\Domain\\Entities\\Education.cs*",
-              "RelativeToolTip": "Domain\\Entities\\Education.cs*",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAaAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-14T11:59:02.823Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 21,
               "Title": "20261212123958_InitialCreate.cs",
               "DocumentMoniker": "C:\\Users\\ulker\\Desktop\\SecondMiniProject\\CourseManagemetSystem\\Repository\\Migrations\\20261212123958_InitialCreate.cs",
               "RelativeDocumentMoniker": "Repository\\Migrations\\20261212123958_InitialCreate.cs",
@@ -158,33 +412,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "BaseRepository.cs",
-              "DocumentMoniker": "C:\\Users\\ulker\\Desktop\\SecondMiniProject\\CourseManagemetSystem\\Repository\\Repositories\\BaseRepository.cs",
-              "RelativeDocumentMoniker": "Repository\\Repositories\\BaseRepository.cs",
-              "ToolTip": "C:\\Users\\ulker\\Desktop\\SecondMiniProject\\CourseManagemetSystem\\Repository\\Repositories\\BaseRepository.cs",
-              "RelativeToolTip": "Repository\\Repositories\\BaseRepository.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA4AAAAfAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-12T13:09:58.476Z",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "IBaseRepository.cs",
-              "DocumentMoniker": "C:\\Users\\ulker\\Desktop\\SecondMiniProject\\CourseManagemetSystem\\Repository\\Repositories\\Interfaces\\IBaseRepository.cs",
-              "RelativeDocumentMoniker": "Repository\\Repositories\\Interfaces\\IBaseRepository.cs",
-              "ToolTip": "C:\\Users\\ulker\\Desktop\\SecondMiniProject\\CourseManagemetSystem\\Repository\\Repositories\\Interfaces\\IBaseRepository.cs",
-              "RelativeToolTip": "Repository\\Repositories\\Interfaces\\IBaseRepository.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAqAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-12T12:53:58.435Z",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 22,
               "Title": "20261214131911_CreateGroupModelAddEducation.cs",
               "DocumentMoniker": "C:\\Users\\ulker\\Desktop\\SecondMiniProject\\CourseManagemetSystem\\Repository\\Migrations\\20261214131911_CreateGroupModelAddEducation.cs",
               "RelativeDocumentMoniker": "Repository\\Migrations\\20261214131911_CreateGroupModelAddEducation.cs",
@@ -194,32 +422,6 @@
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-14T13:19:12.131Z",
               "OwnerCaption": "%3"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "IGroupRepository.cs",
-              "DocumentMoniker": "C:\\Users\\ulker\\Desktop\\SecondMiniProject\\CourseManagemetSystem\\Repository\\Repositories\\Interfaces\\IGroupRepository.cs",
-              "RelativeDocumentMoniker": "Repository\\Repositories\\Interfaces\\IGroupRepository.cs",
-              "ToolTip": "C:\\Users\\ulker\\Desktop\\SecondMiniProject\\CourseManagemetSystem\\Repository\\Repositories\\Interfaces\\IGroupRepository.cs",
-              "RelativeToolTip": "Repository\\Repositories\\Interfaces\\IGroupRepository.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAA+AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-14T12:26:28.847Z",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "IEducationRepository.cs",
-              "DocumentMoniker": "C:\\Users\\ulker\\Desktop\\SecondMiniProject\\CourseManagemetSystem\\Repository\\Repositories\\Interfaces\\IEducationRepository.cs",
-              "RelativeDocumentMoniker": "Repository\\Repositories\\Interfaces\\IEducationRepository.cs",
-              "ToolTip": "C:\\Users\\ulker\\Desktop\\SecondMiniProject\\CourseManagemetSystem\\Repository\\Repositories\\Interfaces\\IEducationRepository.cs",
-              "RelativeToolTip": "Repository\\Repositories\\Interfaces\\IEducationRepository.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAIAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-14T10:57:46.685Z",
-              "OwnerCaption": "%2"
             }
           ]
         }

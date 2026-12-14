@@ -20,19 +20,24 @@ namespace Repository.Repositories
             return await _dbset.Include(x => x.Education).Where(x => x.Education.Name.ToLower().Contains(educationName.ToLower())).ToListAsync();
         }
 
-        public Task<List<Group>> GetAllWithEducationId(int educationId)
+        public async Task<List<Group>> GetAllWithEducationId(int educationId)
         {
-            throw new NotImplementedException();
+            return await _dbset.Include(x => x.Education).Where(x => x.EducationId == educationId).ToListAsync();
         }
 
-        public Task<List<Group>> SearchAsnyc(string entity)
+        public async Task<List<Group>> SearchAsnyc(string entity)
         {
-            throw new NotImplementedException();
+            return await _dbset.Include(x => x.Education).Where(x => x.Name.Contains(entity)).ToListAsync();
         }
 
-        public Task<List<Group>> SortWithCapacity(string text)
+        public async Task<List<Group>> SortWithCapacity(string text)
         {
-            throw new NotImplementedException();
+            if (text.Trim().ToLower() == "asc")
+            {
+                return await _dbset.OrderBy(x => x.Capacity).ToListAsync();
+            }
+            return await _dbset.OrderByDescending(x => x.Capacity).ToListAsync();
+
         }
     }
 }

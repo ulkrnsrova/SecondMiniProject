@@ -18,5 +18,17 @@ namespace Repository.Data
             optionsBuilder.UseSqlServer(
                 "Server=(localdb)\\MSSQLLocalDB;Database=PA103AppDb;Trusted_Connection=True;TrustServerCertificate=True;");
         }
+        protected override void OnModelCreating(ModelBuilder modelBuilder)
+        {
+            modelBuilder.Entity<StudentGroup>()
+     .HasOne(x => x.Student)
+     .WithMany(x => x.StudentGroups)
+     .HasForeignKey(x => x.StudentId);
+
+            modelBuilder.Entity<StudentGroup>()
+                .HasOne(x => x.Group)
+                .WithMany()
+                .HasForeignKey(x => x.GroupId);
+        }
     }
 }
