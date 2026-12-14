@@ -15,22 +15,22 @@ namespace Repository.Repositories
 {
     public class GroupRepository : BaseRepository<Group>, IGroupRepository
     {
-        public async Task<List<Education>> FilterByEducationName(string educationName)
+        public async Task<List<Group>> FilterByEducationName(string educationName)
+        {
+            return await _dbset.Include(x => x.Education).Where(x => x.Education.Name.ToLower().Contains(educationName.ToLower())).ToListAsync();
+        }
+
+        public Task<List<Group>> GetAllWithEducationId(int educationId)
         {
             throw new NotImplementedException();
         }
 
-        public Task<List<Education>> GetAllWithEducationId(int educationId)
+        public Task<List<Group>> SearchAsnyc(string entity)
         {
             throw new NotImplementedException();
         }
 
-        public Task<List<Education>> SearchAsnyc(string entity)
-        {
-            throw new NotImplementedException();
-        }
-
-        public Task<List<Education>> SortWithCapacity(string text)
+        public Task<List<Group>> SortWithCapacity(string text)
         {
             throw new NotImplementedException();
         }

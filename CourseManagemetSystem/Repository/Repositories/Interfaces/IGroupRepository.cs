@@ -8,9 +8,9 @@ namespace Repository.Repositories.Interfaces
 {
     public interface IGroupRepository : IBaseRepository<Group>
     {
-        public Task<List<Education>> SearchAsnyc(string entity);
-        public Task<List<Education>> FilterByEducationName(string educationName);
-        public Task<List<Education>> GetAllWithEducationId(int educationId);
-        public Task<List<Education>> SortWithCapacity(string text);
+        public Task<List<Group>> SearchAsnyc(string entity);
+        public Task<List<Group>> FilterByEducationName(string educationName);
+        public Task<List<Group>> GetAllWithEducationId(int educationId);
+        public Task<List<Group>> SortWithCapacity(string text);
     }
 }
