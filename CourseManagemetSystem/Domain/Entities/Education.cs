@@ -8,6 +8,7 @@ namespace Domain.Entities
     {
         public string Name  { get; set; }
         public string Color  { get; set; }
+        public ICollection<Group> Group { get; set; } = new List<Group>();
 
     }
 }

@@ -30,7 +30,7 @@ namespace Repository.Services
              _dbset.Remove(entity);
             await _context.SaveChangesAsync();
         }
-
+           
         public async Task<IEnumerable<T>> GetAllAsnyc()
         {
             return await _dbset.ToListAsync();

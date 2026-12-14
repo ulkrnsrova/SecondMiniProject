@@ -60,11 +60,16 @@ namespace Repository.Migrations
                     b.Property<DateTime>("CreatedDate")
                         .HasColumnType("datetime2");
 
+                    b.Property<int>("EducationId")
+                        .HasColumnType("int");
+
                     b.Property<string>("Name")
                         .IsRequired()
                         .HasColumnType("nvarchar(max)");
 
                     b.HasKey("Id");
+
+                    b.HasIndex("EducationId");
 
                     b.ToTable("Groups");
                 });
@@ -157,6 +162,17 @@ namespace Repository.Migrations
                     b.ToTable("Users");
                 });
 
+            modelBuilder.Entity("Domain.Entities.Group", b =>
+                {
+                    b.HasOne("Domain.Entities.Education", "Education")
+                        .WithMany("Group")
+                        .HasForeignKey("EducationId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.Navigation("Education");
+                });
+
             modelBuilder.Entity("Domain.Entities.StudentGroup", b =>
                 {
                     b.HasOne("Domain.Entities.Group", "Group")
@@ -174,6 +190,11 @@ namespace Repository.Migrations
                     b.Navigation("Group");
 
                     b.Navigation("Student");
+                });
+
+            modelBuilder.Entity("Domain.Entities.Education", b =>
+                {
+                    b.Navigation("Group");
                 });
 #pragma warning restore 612, 618
         }
