@@ -3,6 +3,18 @@
   "WorkspaceRootPath": "C:\\Users\\ulker\\Desktop\\SecondMiniProject\\CourseManagemetSystem\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{46866F23-4E6C-4714-A441-239433E62EF0}|Service\\Service.csproj|c:\\users\\ulker\\desktop\\secondminiproject\\coursemanagemetsystem\\service\\helpers\\exceptions\\notfoundexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{46866F23-4E6C-4714-A441-239433E62EF0}|Service\\Service.csproj|solutionrelative:service\\helpers\\exceptions\\notfoundexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46866F23-4E6C-4714-A441-239433E62EF0}|Service\\Service.csproj|c:\\users\\ulker\\desktop\\secondminiproject\\coursemanagemetsystem\\service\\helpers\\exceptions\\invalidinputexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{46866F23-4E6C-4714-A441-239433E62EF0}|Service\\Service.csproj|solutionrelative:service\\helpers\\exceptions\\invalidinputexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46866F23-4E6C-4714-A441-239433E62EF0}|Service\\Service.csproj|c:\\users\\ulker\\desktop\\secondminiproject\\coursemanagemetsystem\\service\\helpers\\exceptions\\alreadyexistsexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{46866F23-4E6C-4714-A441-239433E62EF0}|Service\\Service.csproj|solutionrelative:service\\helpers\\exceptions\\alreadyexistsexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{46866F23-4E6C-4714-A441-239433E62EF0}|Service\\Service.csproj|c:\\users\\ulker\\desktop\\secondminiproject\\coursemanagemetsystem\\service\\dtos\\studentdto\\studentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{46866F23-4E6C-4714-A441-239433E62EF0}|Service\\Service.csproj|solutionrelative:service\\dtos\\studentdto\\studentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -155,6 +167,48 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "NotFoundException.cs",
+              "DocumentMoniker": "C:\\Users\\ulker\\Desktop\\SecondMiniProject\\CourseManagemetSystem\\Service\\Helpers\\Exceptions\\NotFoundException.cs",
+              "RelativeDocumentMoniker": "Service\\Helpers\\Exceptions\\NotFoundException.cs",
+              "ToolTip": "C:\\Users\\ulker\\Desktop\\SecondMiniProject\\CourseManagemetSystem\\Service\\Helpers\\Exceptions\\NotFoundException.cs",
+              "RelativeToolTip": "Service\\Helpers\\Exceptions\\NotFoundException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T15:25:07.072Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "InvalidInputException.cs",
+              "DocumentMoniker": "C:\\Users\\ulker\\Desktop\\SecondMiniProject\\CourseManagemetSystem\\Service\\Helpers\\Exceptions\\InvalidInputException.cs",
+              "RelativeDocumentMoniker": "Service\\Helpers\\Exceptions\\InvalidInputException.cs",
+              "ToolTip": "C:\\Users\\ulker\\Desktop\\SecondMiniProject\\CourseManagemetSystem\\Service\\Helpers\\Exceptions\\InvalidInputException.cs",
+              "RelativeToolTip": "Service\\Helpers\\Exceptions\\InvalidInputException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T15:23:35.463Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AlreadyExistsException.cs",
+              "DocumentMoniker": "C:\\Users\\ulker\\Desktop\\SecondMiniProject\\CourseManagemetSystem\\Service\\Helpers\\Exceptions\\AlreadyExistsException.cs",
+              "RelativeDocumentMoniker": "Service\\Helpers\\Exceptions\\AlreadyExistsException.cs",
+              "ToolTip": "C:\\Users\\ulker\\Desktop\\SecondMiniProject\\CourseManagemetSystem\\Service\\Helpers\\Exceptions\\AlreadyExistsException.cs",
+              "RelativeToolTip": "Service\\Helpers\\Exceptions\\AlreadyExistsException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T15:22:27.401Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
               "Title": "StudentDto.cs",
               "DocumentMoniker": "C:\\Users\\ulker\\Desktop\\SecondMiniProject\\CourseManagemetSystem\\Service\\DTOs\\StudentDTO\\StudentDto.cs",
               "RelativeDocumentMoniker": "Service\\DTOs\\StudentDTO\\StudentDto.cs",
@@ -168,7 +222,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 5,
               "Title": "GroupDto.cs",
               "DocumentMoniker": "C:\\Users\\ulker\\Desktop\\SecondMiniProject\\CourseManagemetSystem\\Service\\DTOs\\GroupDTO\\GroupDto.cs",
               "RelativeDocumentMoniker": "Service\\DTOs\\GroupDTO\\GroupDto.cs",
@@ -177,12 +231,11 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAxAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-16T12:10:13.201Z",
-              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 6,
               "Title": "EducationDto.cs",
               "DocumentMoniker": "C:\\Users\\ulker\\Desktop\\SecondMiniProject\\CourseManagemetSystem\\Service\\DTOs\\EducationDTO\\EducationDto.cs",
               "RelativeDocumentMoniker": "Service\\DTOs\\EducationDTO\\EducationDto.cs",
@@ -191,12 +244,11 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAGAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-16T12:04:08.237Z",
-              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 11,
               "Title": "UserRegisterDto.cs",
               "DocumentMoniker": "C:\\Users\\ulker\\Desktop\\SecondMiniProject\\CourseManagemetSystem\\Service\\DTOs\\UserDTO\\UserRegisterDto.cs",
               "RelativeDocumentMoniker": "Service\\DTOs\\UserDTO\\UserRegisterDto.cs",
@@ -205,12 +257,11 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAWAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-16T11:56:20.54Z",
-              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 8,
               "Title": "GroupUpdateDto.cs",
               "DocumentMoniker": "C:\\Users\\ulker\\Desktop\\SecondMiniProject\\CourseManagemetSystem\\Service\\DTOs\\GroupDTO\\GroupUpdateDto.cs",
               "RelativeDocumentMoniker": "Service\\DTOs\\GroupDTO\\GroupUpdateDto.cs",
@@ -219,12 +270,11 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-16T11:43:31.521Z",
-              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 7,
               "Title": "Group.cs",
               "DocumentMoniker": "C:\\Users\\ulker\\Desktop\\SecondMiniProject\\CourseManagemetSystem\\Domain\\Entities\\Group.cs",
               "RelativeDocumentMoniker": "Domain\\Entities\\Group.cs",
@@ -233,12 +283,11 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-14T12:49:45.848Z",
-              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 4,
               "Title": "Student.cs",
               "DocumentMoniker": "C:\\Users\\ulker\\Desktop\\SecondMiniProject\\CourseManagemetSystem\\Domain\\Entities\\Student.cs",
               "RelativeDocumentMoniker": "Domain\\Entities\\Student.cs",
@@ -247,12 +296,11 @@
               "ViewState": "AgIAAAMAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-14T13:59:26.505Z",
-              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 12,
               "Title": "UserLoginDto.cs",
               "DocumentMoniker": "C:\\Users\\ulker\\Desktop\\SecondMiniProject\\CourseManagemetSystem\\Service\\DTOs\\UserDTO\\UserLoginDto.cs",
               "RelativeDocumentMoniker": "Service\\DTOs\\UserDTO\\UserLoginDto.cs",
@@ -261,12 +309,11 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAWAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-16T11:47:51.501Z",
-              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 14,
               "Title": "EducationUpdateDto.cs",
               "DocumentMoniker": "C:\\Users\\ulker\\Desktop\\SecondMiniProject\\CourseManagemetSystem\\Service\\DTOs\\EducationDTO\\EducationUpdateDto.cs",
               "RelativeDocumentMoniker": "Service\\DTOs\\EducationDTO\\EducationUpdateDto.cs",
@@ -275,12 +322,11 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAKAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-16T11:45:52.795Z",
-              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 15,
               "Title": "EducationCreateDto.cs",
               "DocumentMoniker": "C:\\Users\\ulker\\Desktop\\SecondMiniProject\\CourseManagemetSystem\\Service\\DTOs\\EducationDTO\\EducationCreateDto.cs",
               "RelativeDocumentMoniker": "Service\\DTOs\\EducationDTO\\EducationCreateDto.cs",
@@ -289,12 +335,11 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAADAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-16T11:45:30.275Z",
-              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 9,
               "Title": "Education.cs",
               "DocumentMoniker": "C:\\Users\\ulker\\Desktop\\SecondMiniProject\\CourseManagemetSystem\\Domain\\Entities\\Education.cs",
               "RelativeDocumentMoniker": "Domain\\Entities\\Education.cs",
@@ -303,12 +348,11 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABKAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-14T11:59:02.823Z",
-              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 10,
               "Title": "GroupCreateDto.cs",
               "DocumentMoniker": "C:\\Users\\ulker\\Desktop\\SecondMiniProject\\CourseManagemetSystem\\Service\\DTOs\\GroupDTO\\GroupCreateDto.cs",
               "RelativeDocumentMoniker": "Service\\DTOs\\GroupDTO\\GroupCreateDto.cs",
@@ -317,12 +361,11 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAqAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-16T11:42:52.414Z",
-              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 13,
               "Title": "User.cs",
               "DocumentMoniker": "C:\\Users\\ulker\\Desktop\\SecondMiniProject\\CourseManagemetSystem\\Domain\\Entities\\User.cs",
               "RelativeDocumentMoniker": "Domain\\Entities\\User.cs",
@@ -331,12 +374,11 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAVAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-14T15:09:23.151Z",
-              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 16,
               "Title": "StudentCreateDto.cs",
               "DocumentMoniker": "C:\\Users\\ulker\\Desktop\\SecondMiniProject\\CourseManagemetSystem\\Service\\DTOs\\StudentDTO\\StudentCreateDto.cs",
               "RelativeDocumentMoniker": "Service\\DTOs\\StudentDTO\\StudentCreateDto.cs",
@@ -345,12 +387,11 @@
               "ViewState": "AgIAAA4AAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-16T11:39:58.588Z",
-              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
+              "DocumentIndex": 17,
               "Title": "StudentUpdateDto.cs",
               "DocumentMoniker": "C:\\Users\\ulker\\Desktop\\SecondMiniProject\\CourseManagemetSystem\\Service\\DTOs\\StudentDTO\\StudentUpdateDto.cs",
               "RelativeDocumentMoniker": "Service\\DTOs\\StudentDTO\\StudentUpdateDto.cs",
@@ -359,12 +400,11 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-16T11:28:03.347Z",
-              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 15,
+              "DocumentIndex": 18,
               "Title": "Service",
               "DocumentMoniker": "C:\\Users\\ulker\\Desktop\\SecondMiniProject\\CourseManagemetSystem\\Service\\Service.csproj",
               "RelativeDocumentMoniker": "Service\\Service.csproj",
@@ -373,12 +413,11 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
               "WhenOpened": "2026-12-16T11:01:03.961Z",
-              "EditorCaption": "",
               "OwnerCaption": "Service"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 19,
+              "DocumentIndex": 22,
               "Title": "IEducationRepository.cs",
               "DocumentMoniker": "C:\\Users\\ulker\\Desktop\\SecondMiniProject\\CourseManagemetSystem\\Repository\\Repositories\\Interfaces\\IEducationRepository.cs",
               "RelativeDocumentMoniker": "Repository\\Repositories\\Interfaces\\IEducationRepository.cs",
@@ -391,7 +430,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 18,
+              "DocumentIndex": 21,
               "Title": "UserRepository.cs",
               "DocumentMoniker": "C:\\Users\\ulker\\Desktop\\SecondMiniProject\\CourseManagemetSystem\\Repository\\Repositories\\UserRepository.cs",
               "RelativeDocumentMoniker": "Repository\\Repositories\\UserRepository.cs",
@@ -404,7 +443,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 16,
+              "DocumentIndex": 19,
               "Title": "StudentRepository.cs",
               "DocumentMoniker": "C:\\Users\\ulker\\Desktop\\SecondMiniProject\\CourseManagemetSystem\\Repository\\Repositories\\StudentRepository.cs",
               "RelativeDocumentMoniker": "Repository\\Repositories\\StudentRepository.cs",
@@ -413,12 +452,11 @@
               "ViewState": "AgIAABAAAAAAAAAAAAAQwCEAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-14T14:44:37.748Z",
-              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 32,
+              "DocumentIndex": 35,
               "Title": "20261214152614_ChangeStudentGroupRelation.cs",
               "DocumentMoniker": "C:\\Users\\ulker\\Desktop\\SecondMiniProject\\CourseManagemetSystem\\Repository\\Migrations\\20261214152614_ChangeStudentGroupRelation.cs",
               "RelativeDocumentMoniker": "Repository\\Migrations\\20261214152614_ChangeStudentGroupRelation.cs",
@@ -431,7 +469,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 17,
+              "DocumentIndex": 20,
               "Title": "GroupRepository.cs",
               "DocumentMoniker": "C:\\Users\\ulker\\Desktop\\SecondMiniProject\\CourseManagemetSystem\\Repository\\Repositories\\GroupRepository.cs",
               "RelativeDocumentMoniker": "Repository\\Repositories\\GroupRepository.cs",
@@ -444,7 +482,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 20,
+              "DocumentIndex": 23,
               "Title": "IStudentRepository.cs",
               "DocumentMoniker": "C:\\Users\\ulker\\Desktop\\SecondMiniProject\\CourseManagemetSystem\\Repository\\Repositories\\Interfaces\\IStudentRepository.cs",
               "RelativeDocumentMoniker": "Repository\\Repositories\\Interfaces\\IStudentRepository.cs",
@@ -457,7 +495,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 21,
+              "DocumentIndex": 24,
               "Title": "AppDbContext.cs",
               "DocumentMoniker": "C:\\Users\\ulker\\Desktop\\SecondMiniProject\\CourseManagemetSystem\\Repository\\Data\\AppDbContext.cs",
               "RelativeDocumentMoniker": "Repository\\Data\\AppDbContext.cs",
@@ -470,7 +508,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 22,
+              "DocumentIndex": 25,
               "Title": "20261214145330_AddStudentModelGRoup.cs",
               "DocumentMoniker": "C:\\Users\\ulker\\Desktop\\SecondMiniProject\\CourseManagemetSystem\\Repository\\Migrations\\20261214145330_AddStudentModelGRoup.cs",
               "RelativeDocumentMoniker": "Repository\\Migrations\\20261214145330_AddStudentModelGRoup.cs",
@@ -483,7 +521,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 33,
+              "DocumentIndex": 36,
               "Title": "20261214151916_AddStudentGroupRelation.cs",
               "DocumentMoniker": "C:\\Users\\ulker\\Desktop\\SecondMiniProject\\CourseManagemetSystem\\Repository\\Migrations\\20261214151916_AddStudentGroupRelation.cs",
               "RelativeDocumentMoniker": "Repository\\Migrations\\20261214151916_AddStudentGroupRelation.cs",
@@ -496,7 +534,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 23,
+              "DocumentIndex": 26,
               "Title": "20261214151053_ChangePasswordType.cs",
               "DocumentMoniker": "C:\\Users\\ulker\\Desktop\\SecondMiniProject\\CourseManagemetSystem\\Repository\\Migrations\\20261214151053_ChangePasswordType.cs",
               "RelativeDocumentMoniker": "Repository\\Migrations\\20261214151053_ChangePasswordType.cs",
@@ -509,7 +547,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 24,
+              "DocumentIndex": 27,
               "Title": "IUserRepository.cs",
               "DocumentMoniker": "C:\\Users\\ulker\\Desktop\\SecondMiniProject\\CourseManagemetSystem\\Repository\\Repositories\\Interfaces\\IUserRepository.cs",
               "RelativeDocumentMoniker": "Repository\\Repositories\\Interfaces\\IUserRepository.cs",
@@ -522,7 +560,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 25,
+              "DocumentIndex": 28,
               "Title": "IBaseRepository.cs",
               "DocumentMoniker": "C:\\Users\\ulker\\Desktop\\SecondMiniProject\\CourseManagemetSystem\\Repository\\Repositories\\Interfaces\\IBaseRepository.cs",
               "RelativeDocumentMoniker": "Repository\\Repositories\\Interfaces\\IBaseRepository.cs",
@@ -535,7 +573,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 26,
+              "DocumentIndex": 29,
               "Title": "IGroupRepository.cs",
               "DocumentMoniker": "C:\\Users\\ulker\\Desktop\\SecondMiniProject\\CourseManagemetSystem\\Repository\\Repositories\\Interfaces\\IGroupRepository.cs",
               "RelativeDocumentMoniker": "Repository\\Repositories\\Interfaces\\IGroupRepository.cs",
@@ -548,7 +586,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 27,
+              "DocumentIndex": 30,
               "Title": "BaseRepository.cs",
               "DocumentMoniker": "C:\\Users\\ulker\\Desktop\\SecondMiniProject\\CourseManagemetSystem\\Repository\\Repositories\\BaseRepository.cs",
               "RelativeDocumentMoniker": "Repository\\Repositories\\BaseRepository.cs",
@@ -561,7 +599,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 28,
+              "DocumentIndex": 31,
               "Title": "EducationRepository.cs",
               "DocumentMoniker": "C:\\Users\\ulker\\Desktop\\SecondMiniProject\\CourseManagemetSystem\\Repository\\Repositories\\EducationRepository.cs",
               "RelativeDocumentMoniker": "Repository\\Repositories\\EducationRepository.cs",
@@ -574,7 +612,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 34,
+              "DocumentIndex": 37,
               "Title": "20261214141157_CreateGroupAddEducationId.cs",
               "DocumentMoniker": "C:\\Users\\ulker\\Desktop\\SecondMiniProject\\CourseManagemetSystem\\Repository\\Migrations\\20261214141157_CreateGroupAddEducationId.cs",
               "RelativeDocumentMoniker": "Repository\\Migrations\\20261214141157_CreateGroupAddEducationId.cs",
@@ -587,7 +625,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 29,
+              "DocumentIndex": 32,
               "Title": "20261212124420_AddStudentGroupsTable.cs",
               "DocumentMoniker": "C:\\Users\\ulker\\Desktop\\SecondMiniProject\\CourseManagemetSystem\\Repository\\Migrations\\20261212124420_AddStudentGroupsTable.cs",
               "RelativeDocumentMoniker": "Repository\\Migrations\\20261212124420_AddStudentGroupsTable.cs",
@@ -600,7 +638,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 30,
+              "DocumentIndex": 33,
               "Title": "20261212123958_InitialCreate.cs",
               "DocumentMoniker": "C:\\Users\\ulker\\Desktop\\SecondMiniProject\\CourseManagemetSystem\\Repository\\Migrations\\20261212123958_InitialCreate.cs",
               "RelativeDocumentMoniker": "Repository\\Migrations\\20261212123958_InitialCreate.cs",
@@ -613,7 +651,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 31,
+              "DocumentIndex": 34,
               "Title": "20261214131911_CreateGroupModelAddEducation.cs",
               "DocumentMoniker": "C:\\Users\\ulker\\Desktop\\SecondMiniProject\\CourseManagemetSystem\\Repository\\Migrations\\20261214131911_CreateGroupModelAddEducation.cs",
               "RelativeDocumentMoniker": "Repository\\Migrations\\20261214131911_CreateGroupModelAddEducation.cs",
