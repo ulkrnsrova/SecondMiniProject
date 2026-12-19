@@ -3745,11 +3745,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\ulker\\Desktop\\SecondMiniProject\\CourseManagemetSystem\\CourseManagemetSystem\\CourseManagemetSystem.csproj",
+      "projectUniqueName": "C:\\Users\\ulker\\Desktop\\second mini project github\\SecondMiniProject\\CourseManagemetSystem\\CourseManagemetSystem\\CourseManagemetSystem.csproj",
       "projectName": "CourseManagemetSystem",
-      "projectPath": "C:\\Users\\ulker\\Desktop\\SecondMiniProject\\CourseManagemetSystem\\CourseManagemetSystem\\CourseManagemetSystem.csproj",
+      "projectPath": "C:\\Users\\ulker\\Desktop\\second mini project github\\SecondMiniProject\\CourseManagemetSystem\\CourseManagemetSystem\\CourseManagemetSystem.csproj",
       "packagesPath": "C:\\Users\\ulker\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\ulker\\Desktop\\SecondMiniProject\\CourseManagemetSystem\\CourseManagemetSystem\\obj\\",
+      "outputPath": "C:\\Users\\ulker\\Desktop\\second mini project github\\SecondMiniProject\\CourseManagemetSystem\\CourseManagemetSystem\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -3771,8 +3771,8 @@
           "framework": "net10.0",
           "targetAlias": "net10.0",
           "projectReferences": {
-            "C:\\Users\\ulker\\Desktop\\SecondMiniProject\\CourseManagemetSystem\\Service\\Service.csproj": {
-              "projectPath": "C:\\Users\\ulker\\Desktop\\SecondMiniProject\\CourseManagemetSystem\\Service\\Service.csproj"
+            "C:\\Users\\ulker\\Desktop\\second mini project github\\SecondMiniProject\\CourseManagemetSystem\\Service\\Service.csproj": {
+              "projectPath": "C:\\Users\\ulker\\Desktop\\second mini project github\\SecondMiniProject\\CourseManagemetSystem\\Service\\Service.csproj"
             }
           }
         }

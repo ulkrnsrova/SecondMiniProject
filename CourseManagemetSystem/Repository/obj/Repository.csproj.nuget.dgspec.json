@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\ulker\\Desktop\\SecondMiniProject\\CourseManagemetSystem\\Repository\\Repository.csproj": {}
+    "C:\\Users\\ulker\\Desktop\\second mini project github\\SecondMiniProject\\CourseManagemetSystem\\Repository\\Repository.csproj": {}
   },
   "projects": {
-    "C:\\Users\\ulker\\Desktop\\SecondMiniProject\\CourseManagemetSystem\\Domain\\Domain.csproj": {
+    "C:\\Users\\ulker\\Desktop\\second mini project github\\SecondMiniProject\\CourseManagemetSystem\\Domain\\Domain.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\ulker\\Desktop\\SecondMiniProject\\CourseManagemetSystem\\Domain\\Domain.csproj",
+        "projectUniqueName": "C:\\Users\\ulker\\Desktop\\second mini project github\\SecondMiniProject\\CourseManagemetSystem\\Domain\\Domain.csproj",
         "projectName": "Domain",
-        "projectPath": "C:\\Users\\ulker\\Desktop\\SecondMiniProject\\CourseManagemetSystem\\Domain\\Domain.csproj",
+        "projectPath": "C:\\Users\\ulker\\Desktop\\second mini project github\\SecondMiniProject\\CourseManagemetSystem\\Domain\\Domain.csproj",
         "packagesPath": "C:\\Users\\ulker\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\ulker\\Desktop\\SecondMiniProject\\CourseManagemetSystem\\Domain\\obj\\",
+        "outputPath": "C:\\Users\\ulker\\Desktop\\second mini project github\\SecondMiniProject\\CourseManagemetSystem\\Domain\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -345,14 +345,14 @@
         }
       }
     },
-    "C:\\Users\\ulker\\Desktop\\SecondMiniProject\\CourseManagemetSystem\\Repository\\Repository.csproj": {
+    "C:\\Users\\ulker\\Desktop\\second mini project github\\SecondMiniProject\\CourseManagemetSystem\\Repository\\Repository.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\ulker\\Desktop\\SecondMiniProject\\CourseManagemetSystem\\Repository\\Repository.csproj",
+        "projectUniqueName": "C:\\Users\\ulker\\Desktop\\second mini project github\\SecondMiniProject\\CourseManagemetSystem\\Repository\\Repository.csproj",
         "projectName": "Repository",
-        "projectPath": "C:\\Users\\ulker\\Desktop\\SecondMiniProject\\CourseManagemetSystem\\Repository\\Repository.csproj",
+        "projectPath": "C:\\Users\\ulker\\Desktop\\second mini project github\\SecondMiniProject\\CourseManagemetSystem\\Repository\\Repository.csproj",
         "packagesPath": "C:\\Users\\ulker\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\ulker\\Desktop\\SecondMiniProject\\CourseManagemetSystem\\Repository\\obj\\",
+        "outputPath": "C:\\Users\\ulker\\Desktop\\second mini project github\\SecondMiniProject\\CourseManagemetSystem\\Repository\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -374,8 +374,8 @@
             "framework": "net10.0",
             "targetAlias": "net10.0",
             "projectReferences": {
-              "C:\\Users\\ulker\\Desktop\\SecondMiniProject\\CourseManagemetSystem\\Domain\\Domain.csproj": {
-                "projectPath": "C:\\Users\\ulker\\Desktop\\SecondMiniProject\\CourseManagemetSystem\\Domain\\Domain.csproj"
+              "C:\\Users\\ulker\\Desktop\\second mini project github\\SecondMiniProject\\CourseManagemetSystem\\Domain\\Domain.csproj": {
+                "projectPath": "C:\\Users\\ulker\\Desktop\\second mini project github\\SecondMiniProject\\CourseManagemetSystem\\Domain\\Domain.csproj"
               }
             }
           }
